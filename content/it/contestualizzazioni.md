@@ -9,7 +9,7 @@ rinvii:
 
 Le contestualizzazioni costituiscono uno degli elementi fondamentali per un corretto utilizzo del framework. In particolare una contestualizzazione coerente con il dominio di applicazione rappresenta il punto di partenza imprescindibile sul quale un'organizzazione può iniziare a costruire un percorso virtuoso indirizzato al miglioramento della propria sicurezza cyber.
 
-Il framework nazionale per la cybersecurity, include tra i suoi contributi una contestualizzazione di esempio per le piccole e medie imprese, [CONTEXT-PMI](http://tool.cybersecurityframework.it/context.php?edit&c=c1).
+Il framework nazionale per la cybersecurity, include tra i suoi contributi una contestualizzazione di esempio per le piccole e medie imprese, [CONTEXT-PMI](/sites/default/files/CSR2015_web.pdf).
 
 Altre organizzazioni ed enti, indpendenti dagli autori del framework hanno successivamente proposto altre contestualizzazioni, adatte a contesti diversi. Questa pagina raccoglie i riferimenti a questi contributi con l'obiettivo di fornire a quanti intendano adottare il framework un punto di partenza basato su esperienze già maturate da altri attori.
 
